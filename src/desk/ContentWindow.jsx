@@ -71,7 +71,7 @@ function Collage({ brand }) {
   )
 }
 
-/* ----- GEXP Software: November 2026 campaign ----- */
+/* ----- GEXP Software: December 2021 campaign ----- */
 
 const FUNNEL = [
   ['Conversations', 232, 150, 'target 150'],
@@ -155,7 +155,7 @@ function GexpCampaign({ brand }) {
         <dl className="studio__meta">
           <div>
             <dt>Period</dt>
-            <dd>November 3 to 30, 2026</dd>
+            <dd>December 2021</dd>
           </div>
           <div>
             <dt>Channels</dt>
@@ -185,7 +185,7 @@ function GexpCampaign({ brand }) {
         </p>
       </Section>
 
-      <Section label="Starting point" title="What the account looked like in October 2026">
+      <Section label="Starting point" title="What the account looked like in November 2021">
         <Table
           head={['Indicator', 'Value', 'Reading']}
           numeric={[1]}
@@ -218,8 +218,8 @@ function GexpCampaign({ brand }) {
 
       <Section label="Objective" title="30 booked calls and 4 website sales in one month">
         <p>
-          Generate 30 booked calls and 4 website sales ($12,000) from Instagram and Facebook between November 3 and 30,
-          2026, with $600 in ad spend.
+          Generate 30 booked calls and 4 website sales ($12,000) from Instagram and Facebook in December 2021, with
+          $600 in ad spend.
         </p>
         <p className="studio__note">
           Worked backward from the sale: 4 sales at a 20% close rate need about 22 calls held; at 75% attendance, 30
@@ -461,7 +461,7 @@ function GexpCampaign({ brand }) {
         </ol>
         <p className="studio__note">
           Next month: raise ads to $900 with 70% on the winning creative, produce 4 new before and after Reels with
-          November clients, publish 2 client case studies and start LinkedIn prospecting with the same qualification
+          December clients, publish 2 client case studies and start LinkedIn prospecting with the same qualification
           process.
         </p>
       </Section>
