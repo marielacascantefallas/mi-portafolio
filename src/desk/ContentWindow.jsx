@@ -159,7 +159,7 @@ function GexpCampaign({ brand }) {
           </div>
           <div>
             <dt>Channels</dt>
-            <dd>Instagram @gexpsoftware and Facebook</dd>
+            <dd>Instagram and Facebook</dd>
           </div>
           <div>
             <dt>Ad budget</dt>
