@@ -46,14 +46,55 @@ export const brands = [
 const upcoming = [
   ['social-club', 'Social Club', 'Instagram · TikTok'],
   ['pico-mar-villas', 'Pico Mar Villas', 'Instagram · Facebook'],
-  ['inflafest', 'Inflafest', 'Instagram · Facebook'],
   ['sunrisehill-glamping', 'Sunrisehill Glamping', 'Instagram · Facebook'],
   ['pura-vita', 'Pura Vita', 'Instagram · Facebook'],
   ['cafe-esperanza', 'Café Esperanza', 'Instagram · Facebook'],
   ['concept-work', 'Concept work', 'Example designs'],
 ].map(([slug, name, platforms]) => ({ slug, name, platforms, kind: 'Social media', rows: [] }))
 
-export const allBrands = [...brands, ...upcoming]
+// Inflafest: the write-up is ready; it shows once its pieces are added to `rows`.
+const inflafest = {
+  slug: 'inflafest',
+  name: 'Inflafest',
+  platforms: 'Instagram · Facebook',
+  kind: 'Social media and Meta ads',
+  rows: [],
+  story: {
+    eyebrow: 'Inflafest · Instagram, Facebook and Meta ads',
+    lead: 'Small, steady Meta ads across the south of Costa Rica that doubled sales compared with 2025.',
+    meta: [
+      ['Period', 'Since January 2026'],
+      ['Channels', 'Instagram, Facebook and WhatsApp'],
+      ['Ad budget', '$10 a day, Monday to Friday'],
+      ['Area', 'Pérez Zeledón, Uvita and Puerto Jiménez'],
+    ],
+    stats: [
+      ['2x', 'sales compared with 2025'],
+      ['+75%', 'WhatsApp sales coming from Instagram since January'],
+      ['+60%', 'followers since January'],
+      ['~$500', 'in earnings each weekend'],
+    ],
+    sections: [
+      {
+        label: 'The approach',
+        title: 'Weekday ads, weekend sales',
+        paras: [
+          'Since the start of 2026, Meta ads have run every week from Monday to Friday at $10 a day, covering the whole southern area from Pérez Zeledón to Uvita and Puerto Jiménez.',
+          'The ads and content send people to WhatsApp, where bookings close during the week, so the weekends bring in around $500 in earnings.',
+        ],
+      },
+      {
+        label: 'Audience today',
+        title: '419 followers on Instagram and 374 on Facebook',
+        paras: [
+          'A small, local audience that grew 60% since January. With that base, WhatsApp sales from Instagram went up 75% and total sales doubled compared with 2025.',
+        ],
+      },
+    ],
+  },
+}
+
+export const allBrands = [...brands, inflafest, ...upcoming]
 export const shownBrands = allBrands.filter((b) => b.rows.length)
 
 export const contentPieces = shownBrands.flatMap((b) => b.rows.flat())

@@ -48,7 +48,7 @@ export default function ContentWindow() {
           </ul>
         </aside>
         <div className="studio__main" tabIndex={0} aria-label={`${brand.name} content`}>
-          {brand.slug === 'gexp-software' ? <GexpCampaign brand={brand} /> : <Collage brand={brand} />}
+          {brand.slug === 'gexp-software' ? <GexpCampaign brand={brand} /> : brand.story ? <BrandStory brand={brand} /> : <Collage brand={brand} />}
         </div>
       </div>
     </section>
@@ -68,6 +68,46 @@ function Collage({ brand }) {
         </div>
       ))}
     </div>
+  )
+}
+
+/* ----- Any brand with a short write-up in data/content.js ----- */
+
+function BrandStory({ brand }) {
+  const s = brand.story
+  return (
+    <article className="studio__case">
+      <header className="studio__head">
+        <p className="studio__eyebrow">{s.eyebrow}</p>
+        <h2 className="studio__lead">{s.lead}</h2>
+        <dl className="studio__meta">
+          {s.meta.map(([dt, dd]) => (
+            <div key={dt}>
+              <dt>{dt}</dt>
+              <dd>{dd}</dd>
+            </div>
+          ))}
+        </dl>
+      </header>
+      <Collage brand={brand} />
+      {s.stats && (
+        <dl className="studio__stats">
+          {s.stats.map(([value, label]) => (
+            <div key={label}>
+              <dt>{label}</dt>
+              <dd>{value}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+      {s.sections.map((sec) => (
+        <Section key={sec.label} label={sec.label} title={sec.title}>
+          {sec.paras.map((p) => (
+            <p key={p}>{p}</p>
+          ))}
+        </Section>
+      ))}
+    </article>
   )
 }
 
