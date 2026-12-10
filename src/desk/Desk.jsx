@@ -69,7 +69,7 @@ function DeskFile({ project, selected, onOpen }) {
 }
 
 // A fan of real posts in the middle of the desk opens the Content Strategy window.
-const FAN = [3, 1, 0, 2, 5].map((i) => contentPieces[i]).filter(Boolean)
+const FAN = [3, 11, 0, 12, 5].map((i) => contentPieces[i]).filter(Boolean)
 
 function ContentFan() {
   const count = brands.length
