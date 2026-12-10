@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
 import portrait from '../assets/portrait-blur.webp'
 import { deskProjects } from '../data/projects'
+import { brands, contentPieces } from '../data/content'
 import Speaker from './Speaker'
 import Preview from './Preview'
 import ProjectStack from './ProjectStack'
@@ -64,6 +65,31 @@ function DeskFile({ project, selected, onOpen }) {
         <span className="file__name">{project.name}</span>
       </a>
     </li>
+  )
+}
+
+// A fan of real posts in the middle of the desk opens the Content Studio.
+const FAN = [3, 1, 0, 2, 5].map((i) => contentPieces[i]).filter(Boolean)
+
+function ContentFan() {
+  const count = brands.length
+  return (
+    <Link
+      to="/content"
+      className="fan"
+      data-origin="content"
+      aria-label={`Open Content Studio, social media and campaigns for ${count === 1 ? 'one brand' : `${count} brands`}`}
+    >
+      <span className="fan__cards" aria-hidden="true">
+        {FAN.map((p, i) => (
+          <img key={p.thumb} src={p.thumb} alt="" width="104" height="130" style={{ '--i': i - 2 }} />
+        ))}
+      </span>
+      <span className="fan__label glass">
+        <strong>Content Studio</strong>
+        <small>Social media and campaigns</small>
+      </span>
+    </Link>
   )
 }
 
@@ -245,6 +271,7 @@ export default function Desk({ children, page = false, home = false }) {
             <ul className="desk__group desk__group--right">{renderFiles(right)}</ul>
           </nav>
         )}
+        {!page && (!children || location.pathname === '/content') && <ContentFan />}
         {home && (
           <section className="phone-stack" aria-labelledby="phone-title">
             <h1 id="phone-title" className="sr-only">

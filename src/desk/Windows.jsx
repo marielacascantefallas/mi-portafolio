@@ -1,15 +1,16 @@
+/* eslint-disable react-refresh/only-export-components */
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import { CATEGORIES, categorySlug, deskProjects } from '../data/projects'
 import { Lights, minimizeToDock, shrinkTo, useCloseOnOutside, useGrowFromNav, useZoomMotion } from './WindowShell'
 import ProjectStack from './ProjectStack'
 
-const TITLES = { work: 'Work', about: 'About', contact: 'Contact' }
+const TITLES = { work: 'Work', about: 'About', contact: 'Contact', content: 'Content Studio' }
 
 // Shared behavior for the Work, About and Contact windows: red (or a click
 // on the desktop) shrinks the window back into its nav pill, yellow sends
 // it to the dock and green fills the screen.
-function useRouteWindow(name) {
+export function useRouteWindow(name) {
   const ref = useRef(null)
   const busy = useRef(false)
   const navigate = useNavigate()

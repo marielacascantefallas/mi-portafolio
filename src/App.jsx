@@ -3,6 +3,7 @@ import { Navigate, Route, Routes, useLocation, useParams } from 'react-router-do
 import Desk from './desk/Desk'
 import { AboutWindow, ContactWindow, WorkWindow } from './desk/Windows'
 import CaseWindow from './desk/CaseWindow'
+import ContentWindow from './desk/ContentWindow'
 import { metaFor } from './seo'
 
 function OldCaseRoute() {
@@ -50,6 +51,14 @@ export default function App() {
           element={
             <Desk>
               <ContactWindow />
+            </Desk>
+          }
+        />
+        <Route
+          path="/content"
+          element={
+            <Desk>
+              <ContentWindow />
             </Desk>
           }
         />

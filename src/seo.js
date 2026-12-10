@@ -19,6 +19,11 @@ const PAGES = {
     description:
       'About Mariela Cascante, a graphic, UX/UI and product designer based in Costa Rica with nearly five years in UX and brand: capabilities, tools and experience.',
   },
+  '/content': {
+    title: 'Content Studio | Mariela Cascante, Social Media and Content Designer',
+    description:
+      'Social media and campaign work by Mariela Cascante: content pieces, ads, content strategy and KPIs for brands like GEXP Software.',
+  },
   '/contact': {
     title: 'Contact | Mariela Cascante, Designer in Costa Rica',
     description:
@@ -42,4 +47,4 @@ export function metaFor(pathname) {
   return { ...PAGES['/'], url: `${SITE}/` }
 }
 
-export const ROUTES = ['/', '/work', '/about', '/contact', ...caseProjects.map((p) => p.link)]
+export const ROUTES = ['/', '/work', '/content', '/about', '/contact', ...caseProjects.map((p) => p.link)]
