@@ -345,4 +345,11 @@ export function minimizeToDock(el, item, done) {
 export function restoreCaseFrom(slug, rect, from) {
   origins.set(slug, { rect, from })
 }
+// Opens a project from a card or file: case studies grow out of it, and
+// projects that live in another window (like Content Strategy) grow too.
+export function openProjectFrom(project, el, from) {
+  if (project.link?.startsWith('/work/')) openCaseFrom(project.slug, el, from)
+  else if (el) setRouteOrigin(el.getBoundingClientRect())
+}
+
 export const caseHome = (slug) => homeOf(slug).from

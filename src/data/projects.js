@@ -232,6 +232,7 @@ export const CATEGORIES = [
   'Web Design',
   'UX/UI Design',
   'Branding',
+  'Content Strategy',
 ]
 
 export const categorySlug = (c) => c.toLowerCase().replace(/\//g, '-').replace(/\s+/g, '-')
@@ -248,7 +249,14 @@ const DESK = {
   'social-club': { kind: 'Concept', categories: ['Branding', 'UX/UI Design', 'UX Architecture', 'User Research'] },
   'pico-mar-villas': { kind: 'Booking website', categories: ['User Research', 'Web Platforms', 'Web Design', 'UX/UI Design'] },
   'mrs-rent-a-car': { kind: 'Brand and website', categories: ['Branding', 'User Research', 'Web Design', 'Web Platforms', 'UX/UI Design'] },
-  'gexp-software': { kind: 'Client site', categories: ['Web Design', 'Branding', 'UX/UI Design'] },
+  // Only in Content Strategy: opens the GEXP campaign in the Content Strategy window.
+  'gexp-software': {
+    kind: 'Social media campaign',
+    categories: ['Content Strategy'],
+    link: '/content?brand=gexp-software',
+    description:
+      'Instagram and Facebook campaign for a software and web design agency in Costa Rica: content pieces, ads, KPIs and a sales process from message to booked call.',
+  },
 }
 
 const ORDER = ['weebtech', 'cafe-esperanza', 'trama', 'hilo', 'ruta', 'goeasy-chat', 'social-club', 'pico-mar-villas', 'mrs-rent-a-car', 'gexp-software']
@@ -261,6 +269,6 @@ export const deskProjects = [
 ]
 
 // Projects with a case study page, in desktop order (drives "Next project").
-export const caseProjects = deskProjects.filter((p) => p.link)
+export const caseProjects = deskProjects.filter((p) => p.link?.startsWith('/work/'))
 
 export default projects

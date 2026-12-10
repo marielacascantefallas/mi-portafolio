@@ -40,6 +40,7 @@ const RICH = {
 export default function CaseWindow() {
   const { slug } = useParams()
   const index = caseProjects.findIndex((p) => p.slug === slug)
+  if (slug === 'gexp-software') return <Navigate to="/content?brand=gexp-software" replace />
   if (index < 0) return <Navigate to="/work" replace />
   return <CaseWindowInner key={slug} slug={slug} index={index} />
 }

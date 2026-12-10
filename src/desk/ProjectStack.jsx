@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { openCaseFrom, rememberCard, takeStackFocus } from './WindowShell'
+import { openProjectFrom, rememberCard, takeStackFocus } from './WindowShell'
 
 // Projects stacked in depth: the current one faces the visitor, the others
 // tilt away above and below. Wheel, trackpad, swipe and arrow keys move one
@@ -114,7 +114,7 @@ export default function ProjectStack({ list, resetKey = 'all', label = 'All proj
               onClick={() => {
                 const card = stageRef.current?.querySelector('.card[aria-current="true"]')
                 rememberCard(card)
-                openCaseFrom(current.slug, card, window.location.pathname === '/' ? '/' : '/work')
+                openProjectFrom(current, card, window.location.pathname === '/' ? '/' : '/work')
               }}
             >
               Open case study
@@ -152,7 +152,7 @@ export default function ProjectStack({ list, resetKey = 'all', label = 'All proj
                     } else {
                       e.preventDefault()
                       rememberCard(e.currentTarget)
-                      openCaseFrom(p.slug, e.currentTarget, window.location.pathname === '/' ? '/' : '/work')
+                      openProjectFrom(p, e.currentTarget, window.location.pathname === '/' ? '/' : '/work')
                       navigate(p.link)
                     }
                   }}

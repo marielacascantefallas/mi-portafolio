@@ -2,11 +2,11 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom'
 import portrait from '../assets/portrait-blur.webp'
 import { deskProjects } from '../data/projects'
-import { brands, contentPieces } from '../data/content'
+import { contentPieces, shownBrands as brands } from '../data/content'
 import Speaker from './Speaker'
 import Preview from './Preview'
 import ProjectStack from './ProjectStack'
-import { dockStore, markFirstPaint, openCaseFrom, rememberFile, restoreCaseFrom, setRouteOrigin, useDock } from './WindowShell'
+import { dockStore, markFirstPaint, openProjectFrom, rememberFile, restoreCaseFrom, setRouteOrigin, useDock } from './WindowShell'
 import './desk.css'
 
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/mariela-cascante-fallas-aba957208'
@@ -41,7 +41,7 @@ function DeskFile({ project, selected, onOpen }) {
     return () => window.removeEventListener('resize', save)
   }, [project.slug])
   const openCase = () => {
-    openCaseFrom(project.slug, imgRef.current, '/')
+    openProjectFrom(project, imgRef.current, '/')
     navigate(project.link)
   }
   const open = (e) => {
@@ -68,7 +68,7 @@ function DeskFile({ project, selected, onOpen }) {
   )
 }
 
-// A fan of real posts in the middle of the desk opens the Content Studio.
+// A fan of real posts in the middle of the desk opens the Content Strategy window.
 const FAN = [3, 1, 0, 2, 5].map((i) => contentPieces[i]).filter(Boolean)
 
 function ContentFan() {
@@ -78,7 +78,7 @@ function ContentFan() {
       to="/content"
       className="fan"
       data-origin="content"
-      aria-label={`Open Content Studio, social media and campaigns for ${count === 1 ? 'one brand' : `${count} brands`}`}
+      aria-label={`Open Content Strategy, social media and campaigns for ${count === 1 ? 'one brand' : `${count} brands`}`}
     >
       <span className="fan__cards" aria-hidden="true">
         {FAN.map((p, i) => (
@@ -86,7 +86,7 @@ function ContentFan() {
         ))}
       </span>
       <span className="fan__label glass">
-        <strong>Content Studio</strong>
+        <strong>Content Strategy</strong>
         <small>Social media and campaigns</small>
       </span>
     </Link>

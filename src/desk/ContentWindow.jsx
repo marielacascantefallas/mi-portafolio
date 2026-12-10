@@ -1,8 +1,8 @@
 import { useSearchParams } from 'react-router-dom'
-import { brands } from '../data/content'
+import { shownBrands as brands } from '../data/content'
 import { useRouteWindow } from './Windows'
 
-// Content Studio: social media and campaign work by brand. Opens from the
+// Content Strategy: social media and campaign work by brand. Opens from the
 // fan of posts in the middle of the desk and shrinks back into it.
 export default function ContentWindow() {
   const { ref, lights, zoomed } = useRouteWindow('content')
@@ -19,13 +19,13 @@ export default function ContentWindow() {
       <div className="win__bar">
         {lights}
         <p className="win__title" aria-hidden="true">
-          Content Studio
+          Content Strategy
         </p>
       </div>
       <div className="studio__grid">
         <aside className="studio__aside">
           <h1 id="studio-title" className="studio__title">
-            Content Studio
+            Content Strategy
           </h1>
           <p className="studio__intro">
             Social media and campaign work: content pieces, ads and the strategy behind them, brand by brand.

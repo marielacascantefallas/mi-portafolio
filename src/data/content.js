@@ -42,4 +42,18 @@ export const brands = [
   },
 ]
 
-export const contentPieces = brands.flatMap((b) => b.rows.flat())
+// Brands waiting for their pieces. They show up as soon as `rows` has images.
+const upcoming = [
+  ['social-club', 'Social Club', 'Instagram · TikTok'],
+  ['pico-mar-villas', 'Pico Mar Villas', 'Instagram · Facebook'],
+  ['inflafest', 'Inflafest', 'Instagram · Facebook'],
+  ['sunrisehill-glamping', 'Sunrisehill Glamping', 'Instagram · Facebook'],
+  ['pura-vita', 'Pura Vita', 'Instagram · Facebook'],
+  ['cafe-esperanza', 'Café Esperanza', 'Instagram · Facebook'],
+  ['concept-work', 'Concept work', 'Example designs'],
+].map(([slug, name, platforms]) => ({ slug, name, platforms, kind: 'Social media', rows: [] }))
+
+export const allBrands = [...brands, ...upcoming]
+export const shownBrands = allBrands.filter((b) => b.rows.length)
+
+export const contentPieces = shownBrands.flatMap((b) => b.rows.flat())

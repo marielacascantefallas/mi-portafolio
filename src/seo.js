@@ -20,7 +20,7 @@ const PAGES = {
       'About Mariela Cascante, a graphic, UX/UI and product designer based in Costa Rica with nearly five years in UX and brand: capabilities, tools and experience.',
   },
   '/content': {
-    title: 'Content Studio | Mariela Cascante, Social Media and Content Designer',
+    title: 'Content Strategy | Mariela Cascante, Content Manager and Strategist',
     description:
       'Social media and campaign work by Mariela Cascante: content pieces, ads, content strategy and KPIs for brands like GEXP Software.',
   },

@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { Lights, growFrom, minimizeToDock, openCaseFrom, shrinkTo, useCloseOnOutside } from './WindowShell'
+import { Lights, growFrom, minimizeToDock, openProjectFrom, shrinkTo, useCloseOnOutside } from './WindowShell'
 
 // Small project window that grows out of the desktop file. Red or a click
 // on the desktop shrinks it back into the file, yellow sends it to the
@@ -31,7 +31,7 @@ export default function Preview({ project, origin, onClose, onMinimized }) {
     )
   }
   const openCase = () => {
-    openCaseFrom(project.slug, ref.current, '/')
+    openProjectFrom(project, ref.current, '/')
     navigate(project.link)
   }
 
@@ -60,7 +60,7 @@ export default function Preview({ project, origin, onClose, onMinimized }) {
         </h2>
         <p className="preview__kind">{project.kind}</p>
         <p className="preview__desc">{project.description}</p>
-        <Link className="btn" to={project.link} onClick={() => openCaseFrom(project.slug, ref.current, '/')}>
+        <Link className="btn" to={project.link} onClick={() => openProjectFrom(project, ref.current, '/')}>
           Open case study
         </Link>
       </div>

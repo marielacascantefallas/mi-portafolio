@@ -2,10 +2,26 @@
 import { useEffect, useRef, useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import { CATEGORIES, categorySlug, deskProjects } from '../data/projects'
+import { shownBrands } from '../data/content'
+
+// Brands from the Content Strategy window that are not desk projects get
+// their own card in the Work stack, under Content Strategy only.
+const deskSlugs = new Set(deskProjects.map((p) => p.slug))
+const contentCards = shownBrands
+  .filter((b) => !deskSlugs.has(b.slug))
+  .map((b) => ({
+    slug: `content-${b.slug}`,
+    title: b.name,
+    kind: 'Social media',
+    categories: ['Content Strategy'],
+    link: `/content?brand=${b.slug}`,
+    cover: b.rows[0][0].thumb,
+  }))
+const workList = [...deskProjects, ...contentCards]
 import { Lights, minimizeToDock, shrinkTo, useCloseOnOutside, useGrowFromNav, useZoomMotion } from './WindowShell'
 import ProjectStack from './ProjectStack'
 
-const TITLES = { work: 'Work', about: 'About', contact: 'Contact', content: 'Content Studio' }
+const TITLES = { work: 'Work', about: 'About', contact: 'Contact', content: 'Content Strategy' }
 
 // Shared behavior for the Work, About and Contact windows: red (or a click
 // on the desktop) shrinks the window back into its nav pill, yellow sends
@@ -60,7 +76,7 @@ export function WorkWindow() {
   const [params, setParams] = useSearchParams()
   const catSlug = params.get('category')
   const category = CATEGORIES.find((c) => categorySlug(c) === catSlug) || null
-  const list = category ? deskProjects.filter((p) => p.categories.includes(category)) : deskProjects
+  const list = category ? workList.filter((p) => p.categories.includes(category)) : deskProjects
   const setCategory = (c) => {
     const next = new URLSearchParams(params)
     if (c) next.set('category', categorySlug(c))
