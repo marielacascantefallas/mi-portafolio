@@ -19,8 +19,8 @@ const person = {
   '@type': 'Person',
   '@id': `${SITE}/#mariela`,
   name: 'Mariela Cascante',
-  jobTitle: 'Product Designer',
-  description: 'Product designer and UX/UI designer in Costa Rica, focused on B2B SaaS products, design systems and AI features.',
+  jobTitle: 'Graphic, UX/UI and Product Designer',
+  description: 'Graphic, UX/UI and product designer in Costa Rica: brand identity, packaging, social media content, websites and SaaS products.',
   url: `${SITE}/`,
   image: OG_IMAGE,
   email: 'mailto:cascantefallasmariela@gmail.com',
@@ -29,7 +29,7 @@ const person = {
   alumniOf: { '@type': 'EducationalOrganization', name: 'Universidad Cenfotec' },
   hasCredential: { '@type': 'EducationalOccupationalCredential', name: 'Google UX Design Professional Certificate' },
   knowsAbout: [
-    'Product Design', 'UX/UI Design', 'UX Architecture', 'Design Systems', 'User Research', 'UX Writing',
+    'Graphic Design', 'Product Design', 'UX/UI Design', 'Social Media Design', 'Packaging Design', 'UX Architecture', 'Design Systems', 'User Research', 'UX Writing',
     'SaaS', 'AI Systems', 'Web Design', 'Branding', 'Figma', 'React', 'Storybook',
   ],
   sameAs: ['https://www.linkedin.com/in/mariela-cascante-fallas-aba957208', 'https://github.com/marielacascantefallas', 'https://www.behance.net/mariellacascante'],
@@ -38,7 +38,7 @@ const person = {
 function jsonLd(route, m) {
   const graph = [
     person,
-    { '@type': 'WebSite', '@id': `${SITE}/#site`, url: `${SITE}/`, name: 'Mariela Cascante, Product Designer', inLanguage: 'en', publisher: { '@id': `${SITE}/#mariela` } },
+    { '@type': 'WebSite', '@id': `${SITE}/#site`, url: `${SITE}/`, name: 'Mariela Cascante, Designer', inLanguage: 'en', publisher: { '@id': `${SITE}/#mariela` } },
   ]
   if (route === '/') {
     graph.push({ '@type': 'ProfilePage', url: `${SITE}/`, name: m.title, mainEntity: { '@id': `${SITE}/#mariela` }, inLanguage: 'en' })

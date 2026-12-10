@@ -179,8 +179,8 @@ export default function Desk({ children, page = false, home = false }) {
       <img className="desk__portrait" src={portrait} alt="" width="600" height="600" fetchPriority="high" />
 
       <header className="desk__top">
-        <Link to="/" className="pill glass desk__role" aria-label="Product Designer, home">
-          Product Designer
+        <Link to="/" className="pill glass desk__role" aria-label="Designer, home">
+          Designer
         </Link>
         <button
           ref={burgerRef}
@@ -248,7 +248,7 @@ export default function Desk({ children, page = false, home = false }) {
         {home && (
           <section className="phone-stack" aria-labelledby="phone-title">
             <h1 id="phone-title" className="sr-only">
-              Mariela Cascante, Product Designer and UX/UI Designer in Costa Rica
+              Mariela Cascante, Graphic, UX/UI and Product Designer in Costa Rica
             </h1>
             <ProjectStack list={deskProjects} label="Projects" />
           </section>
@@ -277,7 +277,7 @@ export default function Desk({ children, page = false, home = false }) {
       <footer className="desk__foot">
         {/* Her name stays for search and screen readers; the bubble is gone. */}
         <div className="desk__foot-start">
-          <Who className="sr-only">Mariela Cascante, Product Designer and UX/UI Designer in Costa Rica</Who>
+          <Who className="sr-only">Mariela Cascante, Graphic, UX/UI and Product Designer in Costa Rica</Who>
         </div>
         <ul className="glass glass--dark desk__links">
           <li>

@@ -71,7 +71,7 @@ export function WorkWindow() {
     <section ref={ref} className={`win work${zoomed ? ' is-zoomed' : ''}`} aria-labelledby="work-title">
       <div className="win__bar">{lights}</div>
       <h1 id="work-title" className="sr-only">
-        Work by Mariela Cascante, Product Designer in Costa Rica
+        Work by Mariela Cascante, Graphic, UX/UI and Product Designer in Costa Rica
       </h1>
       <div className="work__grid">
         <ProjectStack list={list} resetKey={catSlug || 'all'} label={category ? `Projects in ${category}` : 'All projects'} />
@@ -151,7 +151,7 @@ export function AboutWindow() {
                 <li>
                   <span className="xp__when">Present</span>
                   <span>
-                    Freelance<small>Product Designer, UX/UI Designer</small>
+                    Freelance<small>Graphic, UX/UI and Product Designer</small>
                   </span>
                 </li>
                 <li>
