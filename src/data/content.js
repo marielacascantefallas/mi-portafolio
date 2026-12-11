@@ -62,23 +62,18 @@ const inflafest = {
   kind: 'Social media, Meta ads and SEO',
   rows: [
     [
-      infla('post-montegeneral', 'Post: This Sunday, come jump at Montegeneral mall, with a red and blue bounce castle'),
       infla('post-water-slide', 'Post: We bring the fun from Pérez Zeledón to Puerto Jiménez, with kids on an inflatable water slide'),
       infla('post-puerto-jimenez', 'Post: Inflafest is now in Puerto Jiménez, with an aerial photo of the town pier'),
+      infla('post-we-travel', 'Post: Did you know we serve events from Pérez Zeledón to Puerto Jiménez? With a girl jumping'),
     ],
     [
       infla('post-best-fun', 'Post: Our inflatables are the most fun, with a girl lying on the grass'),
       infla('post-best-party', 'Post: Kids want the best party, with a boy jumping'),
-      infla('post-we-travel', 'Post: Did you know we serve events from Pérez Zeledón to Puerto Jiménez? With a girl jumping'),
       infla('post-at-an-event', 'Post: Kids want the best party, with an inflatable set up at an event'),
-    ],
-    [
-      infla('post-water-park', 'Post: Our inflatables are the most fun, with kids splashing in an inflatable water park'),
       infla('post-blue-castle', 'Post: Kids want the best party, with a blue castle and slide'),
-      infla('post-pink-castle', 'Post: Run out of ways to entertain the kids? With a pink bounce castle'),
-      infla('post-holiday-party', 'Post: Holiday party, rent your favorite inflatable'),
     ],
     [
+      infla('post-holiday-party', 'Post: Holiday party, rent your favorite inflatable'),
       infla('post-year-end', 'Post: The end of the year is near, with an inflatable water slide'),
       infla('post-december', 'Post: This December, rent your favorite inflatable for parties and events'),
       infla('post-vacation', 'Post: Vacation is here, have you booked your inflatable?'),
