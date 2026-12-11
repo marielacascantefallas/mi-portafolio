@@ -102,9 +102,20 @@ function BrandStory({ brand }) {
       )}
       {s.sections.map((sec) => (
         <Section key={sec.label} label={sec.label} title={sec.title}>
-          {sec.paras.map((p) => (
+          {sec.paras?.map((p) => (
             <p key={p}>{p}</p>
           ))}
+          {sec.list && (
+            <ul className="studio__pairs">
+              {sec.list.map(([strong, text]) => (
+                <li key={strong}>
+                  <strong>{strong}</strong> {text}
+                </li>
+              ))}
+            </ul>
+          )}
+          {sec.table && <Table head={sec.table.head} rows={sec.table.rows} />}
+          {sec.note && <p className="studio__note">{sec.note}</p>}
         </Section>
       ))}
     </article>

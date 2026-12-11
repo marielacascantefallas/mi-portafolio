@@ -1968,3 +1968,8 @@
     display: none;
   }
 }
+
+.studio__pairs + .studio__table-wrap,
+.studio__sec p + .studio__table-wrap {
+  margin-top: 20px;
+}
