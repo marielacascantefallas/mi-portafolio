@@ -8,6 +8,7 @@ import GoEasyCaseStudy from '../pages/GoEasyCaseStudy'
 import WeebtechCaseStudy from '../pages/WeebtechCaseStudy'
 import MrsCaseStudy from '../pages/MrsCaseStudy'
 import CafeEsperanzaCaseStudy from '../pages/CafeEsperanzaCaseStudy'
+import PuraVitaCaseStudy from '../pages/PuraVitaCaseStudy'
 import PicoMarCaseStudy from '../pages/PicoMarCaseStudy'
 import SocialClubCaseStudy from '../pages/SocialClubCaseStudy'
 import SimpleCaseStudy from '../components/CaseStudy/SimpleCaseStudy'
@@ -26,6 +27,7 @@ const RICH = {
   weebtech: WeebtechCaseStudy,
   'mrs-rent-a-car': MrsCaseStudy,
   'cafe-esperanza': CafeEsperanzaCaseStudy,
+  'pura-vita': PuraVitaCaseStudy,
   'pico-mar-villas': PicoMarCaseStudy,
   trama: TramaCaseStudy,
   hilo: HiloCaseStudy,

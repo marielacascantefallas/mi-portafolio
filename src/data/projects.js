@@ -17,10 +17,28 @@ import weebtechBanner from '../assets/projects/weebtech-banner.jpg'
 import weebtechCard from '../assets/projects/weebtech-card.jpg'
 import cafeEsperanzaBanner from '../assets/projects/cafe-esperanza-banner.jpg'
 import cafeEsperanzaCard from '../assets/projects/cafe-esperanza-card.jpg'
+import puraVitaBanner from '../assets/projects/pura-vita-banner.jpg'
+import puraVitaCard from '../assets/projects/pura-vita-card.jpg'
 const THUMBS = import.meta.glob('../assets/thumbs/*.webp', { eager: true, import: 'default' })
 const thumb = (slug) => THUMBS[`../assets/thumbs/${slug}.webp`]
 
 const projects = [
+  {
+    id: 20,
+    title: 'Pura Vita',
+    slug: 'pura-vita',
+    description:
+      'Brand identity, packaging, labels, stickers and social media for a Costa Rican fruit and vegetable producer that sells at local markets.',
+    tags: ['Brand Identity', 'Packaging', 'Social Media'],
+    // Rich page: src/pages/PuraVitaCaseStudy.jsx.
+    image: puraVitaBanner,
+    imageWidth: 2000,
+    imageHeight: 950,
+    cardImage: puraVitaCard,
+    cardImageWidth: 2000,
+    cardImageHeight: 1500,
+    link: '/work/pura-vita',
+  },
   {
     id: 19,
     title: 'Café Esperanza',
@@ -241,6 +259,7 @@ export const categorySlug = (c) => c.toLowerCase().replace(/\//g, '-').replace(/
 // Mariella) and the cover used as the desktop file icon.
 const DESK = {
   'cafe-esperanza': { kind: 'Brand and packaging', categories: ['Branding', 'User Research'] },
+  'pura-vita': { kind: 'Brand and packaging', categories: ['Branding'] },
   weebtech: { kind: 'Brand and website', categories: ['Branding', 'User Research', 'Web Design', 'Web Platforms', 'UX/UI Design'] },
   trama: { name: 'Trama', kind: 'Design system', categories: ['UX Architecture', 'SaaS Infrastructure', 'UX/UI Design'] },
   hilo: { kind: 'AI product', categories: ['UX Architecture', 'SaaS Infrastructure', 'AI Systems', 'User Research', 'UX/UI Design'] },
@@ -259,7 +278,7 @@ const DESK = {
   },
 }
 
-const ORDER = ['weebtech', 'cafe-esperanza', 'trama', 'hilo', 'ruta', 'goeasy-chat', 'social-club', 'pico-mar-villas', 'mrs-rent-a-car', 'gexp-software']
+const ORDER = ['weebtech', 'cafe-esperanza', 'pura-vita', 'trama', 'hilo', 'ruta', 'goeasy-chat', 'social-club', 'pico-mar-villas', 'mrs-rent-a-car', 'gexp-software']
 
 export const deskProjects = [
   ...ORDER.map((slug) => {

@@ -171,6 +171,34 @@
   --case-accent: #ffc75a;
 }
 
+/* Pura Vita case study: brand deep green on light, lime on dark. */
+.pv-cs {
+  --case-accent: #0a4737;
+}
+
+[data-theme='dark'] .pv-cs {
+  --case-accent: #a9c95a;
+}
+
+.pv-cs .pv-cs__video video {
+  aspect-ratio: 4 / 5;
+  background: #f4eae9;
+}
+
+.pv-cs .wb-cs__pair .pv-cs__video {
+  margin: 0;
+}
+
+.pv-cs__three {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 560px) {
+  .pv-cs__three {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Picomar case study: deep gold on light (6:1), brand gold on dark. */
 .pm-cs {
   --case-accent: #7a5c14;
