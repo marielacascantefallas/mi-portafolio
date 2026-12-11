@@ -364,8 +364,7 @@ export default function PuraVitaCaseStudy() {
                 the stacked logo goes on crates; and posters with the line “It is real food.” put the produce first,
                 with nothing to hide.
               </p>
-              <Pair>
-                <Fig name="post-uniform" size="post" alt="A farmer carrying a crate of vegetables through a field, with the cream Pura Vita isotype on the back of his green shirt." />
+              <Pair three>
                 <Fig name="post-apron" size="post" alt="Hands holding ripe tomatoes in front of a cream apron embroidered with the deep green isotype." />
                 <Fig name="post-cap" size="post" alt="A deep green cap with the cream isotype resting on freshly picked carrots and a mesh bag." />
                 <Fig name="post-uniform-lime" size="post" alt="A farmer in the field with a lime green isotype on the back of his dark shirt." />
@@ -386,10 +385,7 @@ export default function PuraVitaCaseStudy() {
                 <Fig name="phone-2" size="phone" alt="Instagram Story: stacked Pura Vita boxes in deep green with the logo." />
                 <Fig name="phone-3" size="phone" alt="Instagram Story: hands sorting broccoli, carrots, potatoes and tomatoes." />
               </Pair>
-              <Pair>
-                <Fig name="story-lemon" size="story" alt="Story: a lemon covered in Pura Vita stickers on a bright gradient." />
-                <Fig name="post-stories" size="post" alt="Three Pura Vita Stories on phones laid over a box of fresh vegetables." />
-              </Pair>
+              <Fig name="post-stories" size="post" alt="Three Pura Vita Stories on phones laid over a box of fresh vegetables." />
             </Reveal>
           </section>
 
