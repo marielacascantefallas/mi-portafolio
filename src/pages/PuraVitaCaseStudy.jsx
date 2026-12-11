@@ -325,7 +325,6 @@ export default function PuraVitaCaseStudy() {
               <Fig name="post-palette" size="post" alt="Nine color cards floating over a market stall, each with a produce icon and its hex code, from deep green with a carrot to cream with a lettuce leaf." />
             </Reveal>
             <Reveal>
-              <Fig name="stickers-flat" size="board" alt="The full sticker family on deep green: Pura Vita heart and apple, wow, freshh and Juicy word stickers, and icons of produce, a boot, a fork and a flower." />
               <Fig name="stickers-glossy" size="slide" alt="Glossy die-cut vinyl versions of fifteen stickers on cream, from the Pura Vita apple to the carrot and the boot." />
               <Pair>
                 <Video
@@ -389,9 +388,8 @@ export default function PuraVitaCaseStudy() {
               </Pair>
               <Pair>
                 <Fig name="story-lemon" size="story" alt="Story: a lemon covered in Pura Vita stickers on a bright gradient." />
-                <Fig name="story-lemons" size="story" alt="Story: a pile of lemons, each with a small Pura Vita sticker." />
+                <Fig name="post-stories" size="post" alt="Three Pura Vita Stories on phones laid over a box of fresh vegetables." />
               </Pair>
-              <Fig name="post-stories" size="post" alt="Three Pura Vita Stories on phones laid over a box of fresh vegetables." />
             </Reveal>
           </section>
 
